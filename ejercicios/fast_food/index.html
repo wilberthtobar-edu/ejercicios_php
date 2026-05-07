@@ -1,0 +1,44 @@
+<html>
+<head>
+<title>Pedido de Comida</title>
+</head>
+
+<body>
+
+<h1>Pedido de Comida</h1>
+
+<form action="procesar.php" method="POST">
+
+Nombre:
+<input type="text" name="nombre"><br><br>
+
+Hamburguesa:
+<select name="hamburguesa">
+<option value="5">Simple</option>
+<option value="7">Doble</option>
+<option value="10">Especial</option>
+</select>
+<br><br>
+
+Bebida:
+<select name="bebida">
+<option value="1">Pequeña</option>
+<option value="2">Mediana</option>
+<option value="3">Grande</option>
+</select>
+<br><br>
+
+Ingrediente extra:<br>
+<input type="radio" name="ing_extra" value="tocino">Tocino
+<input type="radio" name="ing_extra" value="queso">Queso
+<br><br>
+
+Direccion:
+<textarea name="direccion"></textarea><br><br>
+
+<input type="submit" value="Enviar Pedido">
+
+</form>
+
+</body>
+</html>

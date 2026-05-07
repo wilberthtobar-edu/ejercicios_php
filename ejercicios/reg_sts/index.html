@@ -1,0 +1,51 @@
+<html>
+<head>
+    <title>Registro de Estudiantes</title>
+</head>
+
+<body>
+
+<h1>Registro de Estudiantes</h1>
+
+<form action="procesar.php" method="POST">
+
+Nombre Completo:
+<input type="text" name="nombre"><br><br>
+
+Edad:
+<input type="text" name="edad"><br><br>
+
+Correo:
+<input type="text" name="correo"><br><br>
+
+Contraseña:
+<input type="password" name="clave"><br><br>
+
+Genero:
+<input type="radio" name="genero" value="Masculino">Masculino
+<input type="radio" name="genero" value="Femenino">Femenino
+<br><br>
+
+Materia favorita:<br>
+<input type="text" name="materia"><br><br>
+
+
+Departamento:
+<select name="departamento">
+<option>Santa Ana</option>
+<option>San Salvador</option>
+<option>Ahuachapan</option>
+</select>
+<br><br>
+
+Comentarios:<br>
+<textarea name="comentario" rows="5" cols="30"></textarea>
+<br><br>
+
+<input type="submit" value="Enviar">
+<input type="reset" value="Limpiar">
+
+</form>
+
+</body>
+</html>
